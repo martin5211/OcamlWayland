@@ -1,0 +1,3 @@
+(library
+ (name wl_common)
+ (libraries wayland wayland.protocols cairo2 eio_main unix))

@@ -1,0 +1,18 @@
+# build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cmt
+*.cmti
+*.o
+*.a
+
+# dune
+_build/
+*.install
+
+# opam local switch
+_opam/
+
+# editor
+.vscode/

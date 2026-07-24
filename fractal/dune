@@ -1,0 +1,3 @@
+(executable
+ (name fractal)
+ (libraries wl_common cairo2))

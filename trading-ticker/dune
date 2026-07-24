@@ -1,0 +1,9 @@
+(executable
+ (name trading_ticker)
+ (modules trading_ticker)
+ (libraries wl_common cairo2 mtime.clock unix))
+
+(executable
+ (name trading_candles)
+ (modules trading_candles)
+ (libraries wl_common cairo2 mtime.clock unix))
